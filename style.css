@@ -1,0 +1,108 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+  color: #333;
+}
+
+.container {
+  max-width: 750px;
+  margin: 30px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input, select {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #dcdfe6;
+  border-radius: 6px;
+  outline: none;
+  background: #fafafa;
+}
+
+input:focus, select:focus {
+  border-color: #94a3b8;
+  background: #fff;
+}
+
+button {
+  padding: 10px;
+  font-size: 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #64748b;
+  color: white;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #475569;
+}
+
+#filter {
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.job {
+  background: #f8fafc;
+  border-left: 5px solid #94a3b8;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+}
+
+.job span {
+  display: block;
+  margin: 3px 0;
+  font-size: 14px;
+}
+
+.actions button {
+  margin-right: 5px;
+  font-size: 12px;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+
+/* softer action colors */
+.edit {
+  background: #d4a373;
+  color: white;
+}
+
+.edit:hover {
+  background: #b08968;
+}
+
+.delete {
+  background: #b91c1c;
+  color: white;
+}
+
+.delete:hover {
+  background: #991b1b;
+}
+
+/* subtle status colors (not bright) */
+.status-Applied { border-left-color: #64748b; }
+.status-Interview { border-left-color: #c4a259; }
+.status-Rejected { border-left-color: #b91c1c; }
+.status-Offer { border-left-color: #4d7c0f; }
